@@ -11,8 +11,6 @@ type Address = {
   town: string;
 };
 
-const TITLE = "住所";
-
 const formatAddressString = (data: Address) => {
   return `${data.postalCode} ${data.prefecture}${data.city}${data.town}`;
 };
@@ -67,7 +65,7 @@ function App() {
         };
 
         sendMessage({
-          title: TITLE,
+          title: result.address1,
           description: formatAddressString(data),
           data,
         });
